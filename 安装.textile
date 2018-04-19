@@ -1,4 +1,4 @@
-`cd /www/wwwroot/你的站点域名
+cd /www/wwwroot/你的站点域名
 apt update
 apt install git -y
 git clone -b master https://github.com/NimaQu/ss-panel-v3-mod_Uim.git tmp && mv tmp/.git . && rm -rf tmp && git reset --hard
@@ -8,7 +8,8 @@ chown -R www:www storage
 php composer.phar install
 mv tool/alipay-f2fpay vendor/
 mv -f tool/cacert.pem vendor/guzzle/guzzle/src/Guzzle/Http/Resources/
-mv -f tool/autoload_classmap.php vendor/composer/`
+mv -f tool/autoload_classmap.php vendor/composer/
+
 
 伪静态
 
