@@ -1,0 +1,1 @@
+[Web 客服系統](limit_req zone=anti_spider burst=30 nodelay;  if ($http_user_agent ~* "xxspider|xxbot") {  set $anti_spider $http_user_agent; })
